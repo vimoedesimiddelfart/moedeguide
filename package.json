@@ -7,7 +7,7 @@
   },
   "devDependencies": {
     "@types/nodemailer": "^6.4.0",
-    "@vercel/node": "^5.1.0",
+    "@vercel/node": "^42.0.1",
     "typescript": "^5.5.0"
   }
 }
